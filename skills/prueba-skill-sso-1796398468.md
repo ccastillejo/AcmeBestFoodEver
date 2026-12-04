@@ -1,3 +1,3 @@
 # Prueba Skill SSO Kapi
 
-Creada en vivo usando X-GitHub-Token sin WAVEOPS_APP_ID.
+Actualizada por WaveOps con X-GitHub-Token de usuario sin WAVEOPS_APP_ID.
