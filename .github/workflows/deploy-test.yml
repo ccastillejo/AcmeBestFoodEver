@@ -1,9 +1,11 @@
 name: Deploy Test SSO
 on:
+  push:
+    branches: [master]
   workflow_dispatch:
 jobs:
   deploy:
     runs-on: ubuntu-latest
     environment: qa-test
     steps:
-      - run: echo "Despliegue aprobado automaticamente con token SSO de usuario!"
+      - run: echo "Despliegue post-merge aprobado automaticamente con token SSO de ccastillejo!"
